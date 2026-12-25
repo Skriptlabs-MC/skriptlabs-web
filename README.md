@@ -58,8 +58,8 @@ GITHUB_CLIENT_SECRET=...
 The site runs at `https://sk.efenow.xyz`. Every push to `main` runs the tests and then deploys, including new files in
 `migrations/`. This needs two things once:
 
-1. **Cloudflare token.** In the Cloudflare dashboard, open **My Profile**, **API Tokens**, and create a custom token with
-   the account permissions **Workers Scripts: Edit** and **D1: Edit** and, for the zone `efenow.xyz`, **Workers Routes: Edit**.
+1. **Cloudflare token.** In the Cloudflare dashboard, open **Account API tokens** and create a token with the policy
+   **Edit Cloudflare Workers**, plus edit access to **D1**. Limit it to this account and the zone `efenow.xyz`.
    Save it in this repository as the Actions secret `CLOUDFLARE_API_TOKEN`.
 2. **GitHub sign-in.** Without this step the site works, and it hides the sign-in and the review form.
    1. On GitHub, open the settings of the organization, then **Developer settings**, **OAuth Apps**, **New OAuth app**.
